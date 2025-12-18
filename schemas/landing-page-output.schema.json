@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Landing Page Output Package",
+  "type": "object",
+  "required": [
+    "persona_id",
+    "slug",
+    "version",
+    "format",
+    "content",
+    "metadata",
+    "qa_score"
+  ],
+  "properties": {
+    "persona_id": {
+      "type": "string",
+      "pattern": "^p[0-9]+$"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "format": {
+      "type": "string",
+      "enum": [
+        "html",
+        "markdown"
+      ]
+    },
+    "content": {
+      "type": "string"
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "primary_cta": {
+          "type": "string"
+        },
+        "tracking": {
+          "type": "object"
+        }
+      }
+    },
+    "qa_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "qa_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

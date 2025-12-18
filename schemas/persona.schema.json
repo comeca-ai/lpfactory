@@ -1,0 +1,212 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Persona Dossier",
+  "type": "object",
+  "required": [
+    "persona_id",
+    "label",
+    "context",
+    "awareness_level",
+    "pains_fui",
+    "desires",
+    "objections",
+    "language",
+    "proof_preferences",
+    "cta_next_step"
+  ],
+  "properties": {
+    "persona_id": {
+      "type": "string",
+      "pattern": "^p[0-9]+$"
+    },
+    "label": {
+      "type": "string"
+    },
+    "context": {
+      "type": "object",
+      "required": [
+        "role",
+        "segment"
+      ],
+      "properties": {
+        "role": {
+          "type": "string"
+        },
+        "segment": {
+          "type": "string"
+        },
+        "maturity": {
+          "type": "string"
+        },
+        "company_size": {
+          "type": "string"
+        },
+        "decision_env": {
+          "type": "string"
+        }
+      }
+    },
+    "awareness_level": {
+      "type": "string",
+      "enum": [
+        "unaware",
+        "problem_aware",
+        "solution_aware",
+        "product_aware",
+        "most_aware"
+      ]
+    },
+    "pains_fui": {
+      "type": "object",
+      "required": [
+        "frequent",
+        "urgent",
+        "intense"
+      ],
+      "properties": {
+        "frequent": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "urgent": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "intense": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "desires": {
+      "type": "object",
+      "required": [
+        "desired_state",
+        "success_metrics"
+      ],
+      "properties": {
+        "desired_state": {
+          "type": "string"
+        },
+        "success_metrics": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "emotional_payoff": {
+          "type": "string"
+        }
+      }
+    },
+    "objections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "objection",
+          "underlying_fear",
+          "evidence_needed"
+        ],
+        "properties": {
+          "objection": {
+            "type": "string"
+          },
+          "underlying_fear": {
+            "type": "string"
+          },
+          "evidence_needed": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "buying_triggers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "language": {
+      "type": "object",
+      "required": [
+        "phrases",
+        "tone"
+      ],
+      "properties": {
+        "phrases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "metaphors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "jargon": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tone": {
+          "type": "string"
+        }
+      }
+    },
+    "proof_preferences": {
+      "type": "object",
+      "required": [
+        "trusted_sources",
+        "proof_types"
+      ],
+      "properties": {
+        "trusted_sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "proof_types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "anti_proof": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "cta_next_step": {
+      "type": "object",
+      "required": [
+        "primary_cta",
+        "rationale"
+      ],
+      "properties": {
+        "primary_cta": {
+          "type": "string"
+        },
+        "secondary_cta": {
+          "type": "string"
+        },
+        "rationale": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

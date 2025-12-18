@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{{meta_title}}</title>
+  <meta name="description" content="{{meta_description}}" />
+
+  <!-- Tracking placeholders -->
+  <!-- GA4 / Pixel / Tag Manager aqui -->
+</head>
+<body>
+
+  <!-- HERO -->
+  <header id="hero">
+    <h1>{{headline}}</h1>
+    <p>{{subheadline}}</p>
+
+    <a href="#cta" data-event="cta_click_primary">{{cta_primary_text}}</a>
+
+    <p><strong>{{hero_proof}}</strong></p>
+  </header>
+
+  <!-- IDENTIFICAÇÃO -->
+  <section id="who">
+    <h2>Se isso parece com você…</h2>
+    <ul>
+      {{bullets_identification}}
+    </ul>
+  </section>
+
+  <!-- PROBLEMA -->
+  <section id="problem">
+    <h2>O custo de continuar assim</h2>
+    <ul>
+      {{bullets_problem}}
+    </ul>
+  </section>
+
+  <!-- POR QUE O JEITO COMUM FALHA -->
+  <section id="why-fails">
+    <h2>Por que as soluções comuns não resolvem</h2>
+    <ul>
+      {{bullets_why_fails}}
+    </ul>
+  </section>
+
+  <!-- MECANISMO -->
+  <section id="mechanism">
+    <h2>O que muda com {{mechanism_name}}</h2>
+    <p>{{mechanism_explanation}}</p>
+  </section>
+
+  <!-- ENTREGÁVEIS / BENEFÍCIOS -->
+  <section id="benefits">
+    <h2>O que você recebe</h2>
+    <ul>
+      {{bullets_value_stack}}
+    </ul>
+  </section>
+
+  <!-- PROVAS -->
+  <section id="proof">
+    <h2>Provas</h2>
+    <ul>
+      {{bullets_proof}}
+    </ul>
+  </section>
+
+  <!-- OFERTA -->
+  <section id="offer">
+    <h2>Como funciona</h2>
+    <ol>
+      {{steps_how_it_works}}
+    </ol>
+
+    <p><strong>Investimento:</strong> {{pricing}}</p>
+    <p>{{risk_reversal}}</p>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <h2>Perguntas frequentes</h2>
+    {{faq_blocks}}
+  </section>
+
+  <!-- CTA FINAL -->
+  <section id="cta">
+    <h2>{{cta_final_title}}</h2>
+    <p>{{cta_final_text}}</p>
+    <a href="{{cta_link}}" data-event="cta_click_primary">{{cta_primary_text}}</a>
+    <p><small>{{legal_disclaimer}}</small></p>
+  </section>
+
+</body>
+</html>

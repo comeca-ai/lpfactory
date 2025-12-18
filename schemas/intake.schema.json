@@ -1,0 +1,213 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LP Intake",
+  "type": "object",
+  "required": [
+    "product",
+    "goal",
+    "audience",
+    "constraints"
+  ],
+  "properties": {
+    "product": {
+      "type": "object",
+      "required": [
+        "name",
+        "category",
+        "description"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "mechanism_hint": {
+          "type": "string"
+        },
+        "pricing": {
+          "type": "string"
+        },
+        "assets": {
+          "type": "object",
+          "properties": {
+            "cases": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "testimonials": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "metrics": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "demos": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "links": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "goal": {
+      "type": "object",
+      "required": [
+        "primary_conversion"
+      ],
+      "properties": {
+        "primary_conversion": {
+          "type": "string",
+          "enum": [
+            "lead",
+            "schedule_call",
+            "trial",
+            "purchase",
+            "newsletter",
+            "download"
+          ]
+        },
+        "secondary_goals": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "channel": {
+          "type": "string",
+          "enum": [
+            "ads",
+            "organic",
+            "email",
+            "partners",
+            "mixed"
+          ]
+        },
+        "traffic_temperature": {
+          "type": "string",
+          "enum": [
+            "cold",
+            "warm",
+            "hot",
+            "mixed"
+          ]
+        }
+      }
+    },
+    "audience": {
+      "type": "object",
+      "properties": {
+        "initial_personas": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "string"
+        },
+        "source_material": {
+          "type": "object",
+          "properties": {
+            "interviews": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "crm_notes": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "support_tickets": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "reviews": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "brand": {
+      "type": "object",
+      "properties": {
+        "voice": {
+          "type": "string"
+        },
+        "tone": {
+          "type": "string"
+        },
+        "banned_phrases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "must_use_phrases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "constraints": {
+      "type": "object",
+      "required": [
+        "claims_policy"
+      ],
+      "properties": {
+        "claims_policy": {
+          "type": "string",
+          "description": "O que pode/não pode prometer."
+        },
+        "legal_disclaimer": {
+          "type": "string"
+        },
+        "compliance_notes": {
+          "type": "string"
+        },
+        "must_have_sections": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "must_not_have_sections": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

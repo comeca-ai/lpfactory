@@ -1,0 +1,89 @@
+{
+  "persona_id": "p1",
+  "label": "Gestor Operacional Bombeiro",
+  "context": {
+    "role": "Operações / Coordenação",
+    "segment": "Serviços / Indústria leve",
+    "maturity": "Crescendo rápido",
+    "company_size": "30–200 pessoas",
+    "decision_env": "Influenciador + validação do diretor"
+  },
+  "awareness_level": "problem_aware",
+  "pains_fui": {
+    "frequent": [
+      "Apagar incêndio todo dia e nunca sair do operacional",
+      "Dados espalhados em planilhas e ferramentas desconectadas"
+    ],
+    "urgent": [
+      "Meta do mês está em risco e ninguém sabe o porquê",
+      "Cliente reclama e o time corre sem diagnóstico"
+    ],
+    "intense": [
+      "Retrabalho alto virando custo e atrasando entregas",
+      "Queima de reputação com clientes"
+    ]
+  },
+  "desires": {
+    "desired_state": "Rotina previsível e controle do que realmente importa",
+    "success_metrics": [
+      "menos retrabalho",
+      "cumprir SLA",
+      "previsibilidade semanal"
+    ],
+    "emotional_payoff": "alívio e confiança"
+  },
+  "objections": [
+    {
+      "objection": "Isso vai dar trabalho para implementar?",
+      "underlying_fear": "Virar mais um projeto que morre na praia",
+      "evidence_needed": "Plano de implementação simples + caso semelhante"
+    },
+    {
+      "objection": "Isso é só mais um dashboard?",
+      "underlying_fear": "Gastar tempo/dinheiro e continuar no caos",
+      "evidence_needed": "Demonstração de alertas acionáveis + exemplos"
+    }
+  ],
+  "buying_triggers": [
+    "Falha grave/atraso em entrega",
+    "Perda de cliente por instabilidade",
+    "Meta apertou e o time está sobrecarregado"
+  ],
+  "language": {
+    "phrases": [
+      "apagando incêndio",
+      "ninguém sabe o porquê",
+      "preciso de um alerta simples"
+    ],
+    "metaphors": [
+      "Waze para operação",
+      "painel de avião"
+    ],
+    "jargon": [
+      "SLA",
+      "lead time",
+      "capacidade"
+    ],
+    "tone": "direto, prático, sem enrolação"
+  },
+  "proof_preferences": {
+    "trusted_sources": [
+      "cases do mesmo setor",
+      "demonstração do produto"
+    ],
+    "proof_types": [
+      "mini-case",
+      "número antes/depois",
+      "prints do sistema (reais)"
+    ],
+    "anti_proof": [
+      "promessa vaga",
+      "jargão sem explicação"
+    ]
+  },
+  "cta_next_step": {
+    "primary_cta": "Agendar diagnóstico de 20 minutos",
+    "secondary_cta": "Ver demo gravada",
+    "rationale": "Problema é urgente e ele quer direção rápida com baixo risco."
+  }
+}

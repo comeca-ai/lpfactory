@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Design Tokens",
+  "type": "object",
+  "required": [
+    "persona_id",
+    "design_tokens",
+    "style_rationale",
+    "css_variables"
+  ],
+  "properties": {
+    "persona_id": {
+      "type": "string",
+      "pattern": "^p[0-9]+$"
+    },
+    "design_tokens": {
+      "type": "object",
+      "required": ["colors", "typography", "spacing", "borders", "cta"],
+      "properties": {
+        "colors": {
+          "type": "object",
+          "required": ["primary", "secondary", "background", "text"],
+          "properties": {
+            "primary": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "primary_hover": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "secondary": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "secondary_hover": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "background": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "background_alt": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "text": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "text_muted": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "accent": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "error": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "success": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+          }
+        },
+        "typography": {
+          "type": "object",
+          "required": ["font_heading", "font_body", "font_size_base"],
+          "properties": {
+            "font_heading": { "type": "string" },
+            "font_body": { "type": "string" },
+            "font_size_base": { "type": "string" },
+            "font_size_h1": { "type": "string" },
+            "font_size_h2": { "type": "string" },
+            "font_size_h3": { "type": "string" },
+            "font_size_small": { "type": "string" },
+            "line_height_heading": { "type": "string" },
+            "line_height_body": { "type": "string" },
+            "font_weight_heading": { "type": "string" },
+            "font_weight_body": { "type": "string" }
+          }
+        },
+        "spacing": {
+          "type": "object",
+          "properties": {
+            "xs": { "type": "string" },
+            "sm": { "type": "string" },
+            "md": { "type": "string" },
+            "lg": { "type": "string" },
+            "xl": { "type": "string" },
+            "xxl": { "type": "string" },
+            "section_gap": { "type": "string" }
+          }
+        },
+        "borders": {
+          "type": "object",
+          "properties": {
+            "radius_sm": { "type": "string" },
+            "radius_md": { "type": "string" },
+            "radius_lg": { "type": "string" },
+            "radius_full": { "type": "string" }
+          }
+        },
+        "shadows": {
+          "type": "object",
+          "properties": {
+            "sm": { "type": "string" },
+            "md": { "type": "string" },
+            "lg": { "type": "string" },
+            "xl": { "type": "string" }
+          }
+        },
+        "cta": {
+          "type": "object",
+          "required": ["background", "text"],
+          "properties": {
+            "background": { "type": "string" },
+            "text": { "type": "string" },
+            "hover_background": { "type": "string" },
+            "border_radius": { "type": "string" },
+            "padding": { "type": "string" },
+            "font_weight": { "type": "string" }
+          }
+        }
+      }
+    },
+    "style_rationale": {
+      "type": "object",
+      "required": ["overall_style", "why", "reference_brands"],
+      "properties": {
+        "overall_style": { "type": "string" },
+        "why": { "type": "string" },
+        "reference_brands": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "avoided": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "css_variables": {
+      "type": "string",
+      "description": "CSS :root block with all variables"
+    }
+  }
+}

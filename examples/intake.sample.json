@@ -1,0 +1,77 @@
+{
+  "product": {
+    "name": "Produto Exemplo",
+    "category": "B2B SaaS",
+    "description": "Uma plataforma que ajuda times a reduzir retrabalho e melhorar previsibilidade.",
+    "mechanism_hint": "Sistema de sinais + governança semanal",
+    "pricing": "a partir de R$ 399/mês",
+    "assets": {
+      "cases": [
+        "Case: Empresa X reduziu retrabalho em 30% (link)"
+      ],
+      "testimonials": [
+        "\"Agora sabemos o que fazer antes do problema\" — Cliente Y"
+      ],
+      "metrics": [
+        "redução de retrabalho",
+        "tempo de ciclo",
+        "taxa de conversão"
+      ],
+      "links": [
+        "https://seusite.com"
+      ]
+    }
+  },
+  "goal": {
+    "primary_conversion": "schedule_call",
+    "secondary_goals": [
+      "validar posicionamento",
+      "gerar leads qualificados"
+    ],
+    "channel": "ads",
+    "traffic_temperature": "cold"
+  },
+  "audience": {
+    "initial_personas": [
+      "Gestor Operacional",
+      "Diretor Financeiro"
+    ],
+    "notes": "Público cético com ferramentas; valoriza clareza e prova.",
+    "source_material": {
+      "interviews": [
+        "Transcrição 1...",
+        "Transcrição 2..."
+      ],
+      "crm_notes": [
+        "Objeção comum: 'isso é só mais um dashboard'"
+      ],
+      "support_tickets": [],
+      "reviews": []
+    }
+  },
+  "brand": {
+    "voice": "Estratégico, direto, sem hype",
+    "tone": "didático e pragmático",
+    "banned_phrases": [
+      "revolucionário",
+      "garantido 100%"
+    ],
+    "must_use_phrases": [
+      "sinais antecipados",
+      "decisão antes do atraso"
+    ]
+  },
+  "constraints": {
+    "claims_policy": "Evitar promessas absolutas. Só usar números com fonte/case real.",
+    "legal_disclaimer": "Resultados variam conforme contexto e execução.",
+    "compliance_notes": "Sem prometer ROI garantido.",
+    "must_have_sections": [
+      "FAQ",
+      "Provas",
+      "Como funciona"
+    ],
+    "must_not_have_sections": [
+      "Depoimentos inventados"
+    ]
+  }
+}

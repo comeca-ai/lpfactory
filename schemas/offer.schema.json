@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Offer Card",
+  "type": "object",
+  "required": [
+    "persona_id",
+    "promise",
+    "mechanism",
+    "for_who",
+    "not_for_who",
+    "value_stack",
+    "how_it_works",
+    "proof_assets",
+    "cta",
+    "objections_answers"
+  ],
+  "properties": {
+    "persona_id": {
+      "type": "string",
+      "pattern": "^p[0-9]+$"
+    },
+    "promise": {
+      "type": "string"
+    },
+    "mechanism": {
+      "type": "string"
+    },
+    "for_who": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "not_for_who": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "value_stack": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "how_it_works": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 3,
+      "maxItems": 5
+    },
+    "proof_assets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pricing": {
+      "type": "string"
+    },
+    "risk_reversal": {
+      "type": "string"
+    },
+    "cta": {
+      "type": "object",
+      "required": [
+        "primary",
+        "next_step_description"
+      ],
+      "properties": {
+        "primary": {
+          "type": "string"
+        },
+        "secondary": {
+          "type": "string"
+        },
+        "next_step_description": {
+          "type": "string"
+        }
+      }
+    },
+    "objections_answers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "objection",
+          "answer"
+        ],
+        "properties": {
+          "objection": {
+            "type": "string"
+          },
+          "answer": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
